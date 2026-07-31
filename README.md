@@ -26,7 +26,7 @@ Invisible-Cloak/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Invisible-Cloak.git
+https://github.com/sanika23-project/Invisible-man.git
 ```
 
 ### 2. Go to Project Folder
